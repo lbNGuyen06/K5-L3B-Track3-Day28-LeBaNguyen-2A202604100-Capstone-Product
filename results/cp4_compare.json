@@ -1,0 +1,28 @@
+{
+  "same_manifest": true,
+  "paired": {
+    "both_pass": 14,
+    "both_fail": 14,
+    "fixed": 12,
+    "broken": 0
+  },
+  "mcnemar_p": 0.000488,
+  "pass_hat_k_before": 0.35,
+  "pass_hat_k_after": 0.65,
+  "delta_pass_hat_k": 0.3,
+  "fixed_cases": [
+    "C-002",
+    "C-004",
+    "C-006",
+    "C-007",
+    "C-009",
+    "C-011",
+    "C-013",
+    "C-016",
+    "C-017",
+    "C-019",
+    "C-021",
+    "C-023"
+  ],
+  "regressed_cases": []
+}
