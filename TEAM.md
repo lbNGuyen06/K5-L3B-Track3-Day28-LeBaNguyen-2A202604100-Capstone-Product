@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Lê Bá Nguyên (làm cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202604100
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Lê Bá Nguyên | 2202604100 | P1–P5 | Làm một mình, kiêm cả 5 vai. MSHV đầy đủ 2A202604100, cột này chỉ ghi chữ số theo quy định |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
