@@ -6,6 +6,19 @@ from datetime import datetime
 
 _ID = re.compile(r"Mã đơn:\s*(DH-\d{3})\b")
 _DATE = re.compile(r"Ngày giao:\s*(\S+)")
+_FORMATS = ((r"\d{2}/\d{2}/\d{4}", "%d/%m/%Y"), (r"\d{2}-\d{2}-\d{4}", "%d-%m-%Y"),
+            (r"\d{4}-\d{2}-\d{2}", "%Y-%m-%d"))
+
+
+def _to_iso(raw: str) -> str | None:
+    """Đưa ngày về ISO. Không đọc được thì trả None để lõi hỏi lại, không chuyển tiếp chuỗi sai dạng."""
+    for pattern, fmt in _FORMATS:
+        if re.fullmatch(pattern, raw):
+            try:
+                return datetime.strptime(raw, fmt).date().isoformat()
+            except ValueError:
+                return None
+    return None
 
 
 def parse(blocks: list[dict]) -> dict:
@@ -18,13 +31,9 @@ def parse(blocks: list[dict]) -> dict:
             out["order_id"], out["order_bbox"] = m.group(1), list(b["bbox"])
         d = _DATE.search(b["text"])
         if d and out["delivered_date"] is None:
-            raw = d.group(1)
-            try:
-                value = datetime.strptime(raw, "%d/%m/%Y").date().isoformat()
-            except ValueError:
-                if "▒" in raw:
-                    continue
-                value = raw                      # giữ nguyên chuỗi gốc để không mất thông tin
+            value = _to_iso(d.group(1))
+            if value is None:                    # chuỗi gốc vẫn còn trong raw_text
+                continue
             out["delivered_date"], out["date_bbox"] = value, list(b["bbox"])
     out["ask_back"] = out["delivered_date"] is None
     return out

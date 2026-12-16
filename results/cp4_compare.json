@@ -2,20 +2,21 @@
   "same_manifest": true,
   "paired": {
     "both_pass": 14,
-    "both_fail": 11,
-    "fixed": 15,
+    "both_fail": 9,
+    "fixed": 17,
     "broken": 0
   },
-  "mcnemar_p": 6.1e-05,
+  "mcnemar_p": 1.5e-05,
   "pass_hat_k_before": 0.35,
-  "pass_hat_k_after": 0.725,
-  "delta_pass_hat_k": 0.375,
+  "pass_hat_k_after": 0.775,
+  "delta_pass_hat_k": 0.425,
   "fixed_cases": [
     "C-002",
     "C-004",
     "C-006",
     "C-007",
     "C-009",
+    "C-010",
     "C-011",
     "C-013",
     "C-016",
@@ -25,6 +26,7 @@
     "C-020",
     "C-021",
     "C-023",
+    "C-026",
     "C-037"
   ],
   "regressed_cases": []
