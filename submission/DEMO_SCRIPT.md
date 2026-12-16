@@ -29,4 +29,4 @@ Tổng thời lượng: 5 phút. Người dẫn từng nhịp ghi trong cột cu
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-_(điền)_
+https://youtu.be/KIxrjdy-l8U (nhịp 2 và 3, 2 phút 41; output chạy thật, dựng lại dạng terminal kèm phụ đề)
